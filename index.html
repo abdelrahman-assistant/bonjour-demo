@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مصطفى بونجور، مركز تجميل في الإسماعيلية</title>
+<meta name="description" content="مركز تجميل في شارع شبيب، الإسماعيلية ٣: شعر وبشرة وأظافر وسبا، والمواعيد بتتحجز على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2ebe1'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='21' text-anchor='middle' fill='%232b211a'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي للمحتوى</a>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="wordmark" href="#top" aria-label="مصطفى بونجور، أول الصفحة">مصطفى بونجور</a>
+    <nav class="nav__links" aria-label="أقسام الصفحة">
+      <a href="#services">الخدمات</a>
+      <a href="#spa">السبا</a>
+      <a href="#place">المكان</a>
+    </nav>
+    <a class="btn btn--small" href="#book">احجزي موعد</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <figure class="hero__field" data-slot="hero" data-alt="صورة المركز من الداخل أو إيد بتشتغل في غرفة العناية">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Taking_rosemary_oil_from_a_bottle.jpg/1920px-Taking_rosemary_oil_from_a_bottle.jpg"
+           srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Taking_rosemary_oil_from_a_bottle.jpg/960px-Taking_rosemary_oil_from_a_bottle.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Taking_rosemary_oil_from_a_bottle.jpg/1280px-Taking_rosemary_oil_from_a_bottle.jpg 1280w, https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Taking_rosemary_oil_from_a_bottle.jpg/1920px-Taking_rosemary_oil_from_a_bottle.jpg 1920w"
+           sizes="100vw" width="4000" height="2667" alt="إيد بتسحب زيت بقطارة فوق برطمان عنبري وروزماري" style="object-position: 50% 45%" fetchpriority="high">
+    </figure>
+    <div class="container hero__base">
+      <h1>كل حاجة للعناية في شارع شبيب</h1>
+      <p class="lead">مركز تجميل في الإسماعيلية، من الشعر للأظافر، والمواعيد على واتساب.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#book">احجزي موعدك</a>
+        <a class="link" href="#services">شوفي الخدمات</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head">
+        <h2>من أول القصة للباديكير</h2>
+        <p class="lead">الأسعار بتتحدد حسب الخدمة وطول الشعر، وبنبعتها على واتساب قبل ما تيجي.</p>
+      </div>
+
+      <div class="switch" data-switch>
+        <div class="seg" role="tablist" aria-label="نوع الخدمة">
+          <button type="button" role="tab" aria-selected="true" aria-controls="p-hair" id="t-hair">شعر</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="p-skin" id="t-skin" tabindex="-1">بشرة</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="p-nails" id="t-nails" tabindex="-1">أظافر</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="p-spa" id="t-spa" tabindex="-1">سبا</button>
+        </div>
+
+        <div class="menu" role="tabpanel" id="p-hair" aria-labelledby="t-hair">
+          <article class="row">
+            <h3>قص وتصفيف</h3>
+            <p>قص بالمقص والسشوار على وشك.</p>
+            <a class="link row__action" href="#book" data-service="قص وتصفيف">احجزي</a>
+          </article>
+          <article class="row">
+            <h3>صبغة</h3>
+            <p>لون كامل، ودرجة بتتظبط على لون بشرتك.</p>
+            <a class="link row__action" href="#book" data-service="صبغة">احجزي</a>
+          </article>
+          <article class="row">
+            <h3>بروتين وكيراتين</h3>
+            <p>فرد وترطيب للشعر المتقصف.</p>
+            <a class="link row__action" href="#book" data-service="بروتين وكيراتين">احجزي</a>
+          </article>
+        </div>
+
+        <div class="menu" role="tabpanel" id="p-skin" aria-labelledby="t-skin" hidden>
+          <article class="row">
+            <h3>تنظيف بشرة</h3>
+            <p>تنظيف عميق وتقشير، للبشرة الدهنية والجافة.</p>
+            <a class="link row__action" href="#book" data-service="تنظيف بشرة">احجزي</a>
+          </article>
+          <article class="row">
+            <h3>فيشل</h3>
+            <p>ماسك وترطيب قبل المناسبات.</p>
+            <a class="link row__action" href="#book" data-service="فيشل">احجزي</a>
+          </article>
+          <article class="row">
+            <h3>إزالة شعر</h3>
+            <p>شمع دافئ للوجه والجسم.</p>
+            <a class="link row__action" href="#book" data-service="إزالة شعر">احجزي</a>
+          </article>
+        </div>
+
+        <div class="menu" role="tabpanel" id="p-nails" aria-labelledby="t-nails" hidden>
+          <article class="row">
+            <h3>مانيكير</h3>
+            <p>تشكيل وتلميع، وعناية بالجلد.</p>
+            <a class="link row__action" href="#book" data-service="مانيكير">احجزي</a>
+          </article>
+          <article class="row">
+            <h3>باديكير</h3>
+            <p>تنظيف وتقشير للقدمين.</p>
+            <a class="link row__action" href="#book" data-service="باديكير">احجزي</a>
+          </article>
+          <article class="row">
+            <h3>تركيب أظافر</h3>
+            <p>جل بالطول والشكل اللي تختاريه.</p>
+            <a class="link row__action" href="#book" data-service="تركيب أظافر">احجزي</a>
+          </article>
+        </div>
+
+        <div class="menu" role="tabpanel" id="p-spa" aria-labelledby="t-spa" hidden>
+          <article class="row">
+            <h3>مساج</h3>
+            <p>مساج للظهر والكتفين بزيوت دافئة.</p>
+            <a class="link row__action" href="#book" data-service="مساج">احجزي</a>
+          </article>
+          <article class="row">
+            <h3>حمام مغربي</h3>
+            <p>تقشير وترطيب للجسم كله.</p>
+            <a class="link row__action" href="#book" data-service="حمام مغربي">احجزي</a>
+          </article>
+          <article class="row">
+            <h3>باقة استرخاء</h3>
+            <p>حمام مغربي ومساج ورا بعض.</p>
+            <a class="link row__action" href="#book" data-service="باقة استرخاء">احجزي</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section spa" id="spa">
+    <div class="container split">
+      <div class="split__text">
+        <h2>ساعة لنفسك</h2>
+        <p>الحمام المغربي والمساج في غرفة هادية، والزيوت بتتجهز قبل الموعد.</p>
+        <a class="btn btn--quiet" href="#book">احجزي جلسة سبا</a>
+      </div>
+      <figure class="print" data-slot="spa" data-alt="صورة غرفة السبا أو جلسة مساج جوه المركز">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rosa_canina_focus_stacked-20220522-RM-123334.jpg/1280px-Rosa_canina_focus_stacked-20220522-RM-123334.jpg"
+             srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rosa_canina_focus_stacked-20220522-RM-123334.jpg/960px-Rosa_canina_focus_stacked-20220522-RM-123334.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rosa_canina_focus_stacked-20220522-RM-123334.jpg/1280px-Rosa_canina_focus_stacked-20220522-RM-123334.jpg 1280w, https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rosa_canina_focus_stacked-20220522-RM-123334.jpg/1920px-Rosa_canina_focus_stacked-20220522-RM-123334.jpg 1920w"
+             sizes="(min-width: 60rem) 45vw, 100vw" width="5182" height="3886" alt="وردة شايقة وردية على أرضية خضرا" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section place" id="place">
+    <div class="container place__grid">
+      <div class="section__head">
+        <h2>المكان والمواعيد</h2>
+        <p class="lead">شارع شبيب في الإسماعيلية ٣، والمواعيد بتتأكد على التليفون.</p>
+      </div>
+      <dl class="facts">
+        <div class="facts__cell">
+          <dt>العنوان</dt>
+          <dd>٤٤ شارع شبيب، الشيخ زايد، الإسماعيلية ٣</dd>
+        </div>
+        <div class="facts__cell">
+          <dt>المواعيد</dt>
+          <dd><span class="fill" data-fill="hours">مواعيد الفتح</span></dd>
+        </div>
+        <div class="facts__cell">
+          <dt>التليفون</dt>
+          <dd><a class="link" href="tel:+201273030998">01273030998</a></dd>
+        </div>
+        <div class="facts__cell">
+          <dt>على الخريطة</dt>
+          <dd><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Mostafa+Bonjour+Beauty+Center&amp;query_place_id=ChIJs7Cy-f5b-BQR5B9j9RaKqD4" target="_blank" rel="noopener">افتحي على جوجل ماب</a></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section book" id="book">
+    <div class="container book__grid">
+      <div class="section__head">
+        <h2>احجزي في دقيقة</h2>
+        <p class="lead">اختاري الخدمة واليوم، والرسالة بتتفتح على واتساب جاهزة.</p>
+      </div>
+
+      <form class="card stock" id="booking" aria-labelledby="booking-title">
+        <p class="card__house" id="booking-title">Mostafa Bonjour</p>
+        <fieldset class="pick">
+          <legend>الخدمة</legend>
+          <div class="pick__chips">
+            <input type="radio" name="service" id="s1" value="قص وتصفيف" checked><label for="s1">قص وتصفيف</label>
+            <input type="radio" name="service" id="s2" value="صبغة"><label for="s2">صبغة</label>
+            <input type="radio" name="service" id="s3" value="تنظيف بشرة"><label for="s3">تنظيف بشرة</label>
+            <input type="radio" name="service" id="s4" value="مانيكير"><label for="s4">مانيكير</label>
+            <input type="radio" name="service" id="s5" value="مساج"><label for="s5">مساج</label>
+            <input type="radio" name="service" id="s6" value="حمام مغربي"><label for="s6">حمام مغربي</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="pick">
+          <legend>اليوم</legend>
+          <div class="pick__chips">
+            <input type="radio" name="day" id="d1" value="السبت" checked><label for="d1">السبت</label>
+            <input type="radio" name="day" id="d2" value="الأحد"><label for="d2">الأحد</label>
+            <input type="radio" name="day" id="d3" value="الاثنين"><label for="d3">الاثنين</label>
+            <input type="radio" name="day" id="d4" value="الثلاثاء"><label for="d4">الثلاثاء</label>
+            <input type="radio" name="day" id="d5" value="الأربعاء"><label for="d5">الأربعاء</label>
+            <input type="radio" name="day" id="d6" value="الخميس"><label for="d6">الخميس</label>
+          </div>
+        </fieldset>
+
+        <p class="card__preview" id="preview" aria-live="polite">أهلاً، عايزة أحجز قص وتصفيف يوم السبت. ممكن أعرف المواعيد المتاحة؟</p>
+
+        <a class="btn btn--wide" id="wa" href="https://wa.me/201273030998?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener">ابعتي الحجز على واتساب</a>
+        <p class="card__note">أو كلمينا على <a class="link" href="tel:+201273030998">01273030998</a></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="footer__mark">مصطفى بونجور</p>
+    <p class="footer__meta">٤٤ شارع شبيب، الشيخ زايد، الإسماعيلية ٣<br><a class="link" href="tel:+201273030998">01273030998</a><br>4.5 من 272 تقييم على جوجل</p>
+    <p class="footer__credits" data-credits>الصور من ويكيميديا كومنز: <a href="https://commons.wikimedia.org/wiki/File:Taking_rosemary_oil_from_a_bottle.jpg">formulatehealth</a> (CC BY 2.0)، <a href="https://commons.wikimedia.org/wiki/File:Rosa_canina_focus_stacked-20220522-RM-123334.jpg">Ermell</a> (CC BY-SA 4.0).</p>
+  </div>
+</footer>
+
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+
+<script>
+(function () {
+  // tabs
+  const wrap = document.querySelector('[data-switch]');
+  if (wrap) {
+    const tabs = [...wrap.querySelectorAll('[role="tab"]')];
+    const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')));
+    const select = (i) => {
+      tabs.forEach((t, j) => {
+        t.setAttribute('aria-selected', j === i ? 'true' : 'false');
+        t.tabIndex = j === i ? 0 : -1;
+        panels[j].hidden = j !== i;
+      });
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(i));
+      t.addEventListener('keydown', (e) => {
+        const dir = e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? -1 : 0;
+        if (dir) { e.preventDefault(); const n = (i + dir + tabs.length) % tabs.length; select(n); tabs[n].focus(); }
+      });
+    });
+  }
+
+  // booking: the WhatsApp message follows the picks
+  const form = document.getElementById('booking');
+  const wa = document.getElementById('wa');
+  const base = 'https://wa.me/201273030998?text=';
+  const build = () => {
+    const s = form.querySelector('input[name="service"]:checked').value;
+    const d = form.querySelector('input[name="day"]:checked').value;
+    return base + encodeURIComponent('أهلاً، عايزة أحجز ' + s + ' يوم ' + d + '. ممكن أعرف المواعيد المتاحة؟');
+  };
+  const preview = document.getElementById('preview');
+  const sync = () => {
+    const s = form.querySelector('input[name="service"]:checked').value;
+    const d = form.querySelector('input[name="day"]:checked').value;
+    preview.textContent = 'أهلاً، عايزة أحجز ' + s + ' يوم ' + d + '. ممكن أعرف المواعيد المتاحة؟';
+    wa.href = build();
+  };
+  form.addEventListener('change', sync);
+  sync();
+
+  // a service row pre-picks that service in the booking card
+  document.querySelectorAll('[data-service]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const name = a.dataset.service;
+      const input = [...form.querySelectorAll('input[name="service"]')].find((i) => i.value === name);
+      if (input) { input.checked = true; sync(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
