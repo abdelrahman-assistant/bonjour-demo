@@ -12,6 +12,20 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  </defs>
+</svg>
 <a class="skip" href="#main">تخطي للمحتوى</a>
 
 <header class="nav">
@@ -29,18 +43,22 @@
 <main id="main">
 
   <section class="hero" id="top">
-    <figure class="hero__field" data-slot="hero" data-alt="صورة المركز من الداخل أو إيد بتشتغل في غرفة العناية">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 data-enter style="--i:0">كل حاجة للعناية في شارع شبيب</h1>
+        <p class="lead" data-enter style="--i:1">مركز تجميل في الإسماعيلية، من الشعر للأظافر، والمواعيد على واتساب.</p>
+        <div class="hero__actions" data-enter style="--i:2">
+          <a class="btn" href="#book"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>احجزي موعدك</a>
+          <a class="link" href="#services">شوفي الخدمات</a>
+        </div>
+        <p class="hero__proof" data-enter style="--i:3"><span class="num">4.5</span> من <span class="num">272</span> تقييم على جوجل</p>
+      </div>
+      <figure class="hero__arch" data-slot="hero" data-alt="صورة المركز من الداخل أو إيد بتشتغل في غرفة العناية">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Taking_rosemary_oil_from_a_bottle.jpg/1920px-Taking_rosemary_oil_from_a_bottle.jpg"
            srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Taking_rosemary_oil_from_a_bottle.jpg/960px-Taking_rosemary_oil_from_a_bottle.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Taking_rosemary_oil_from_a_bottle.jpg/1280px-Taking_rosemary_oil_from_a_bottle.jpg 1280w, https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Taking_rosemary_oil_from_a_bottle.jpg/1920px-Taking_rosemary_oil_from_a_bottle.jpg 1920w"
            sizes="100vw" width="4000" height="2667" alt="إيد بتسحب زيت بقطارة فوق برطمان عنبري وروزماري" style="object-position: 50% 45%" fetchpriority="high">
-    </figure>
-    <div class="container hero__base">
-      <h1>كل حاجة للعناية في شارع شبيب</h1>
-      <p class="lead">مركز تجميل في الإسماعيلية، من الشعر للأظافر، والمواعيد على واتساب.</p>
-      <div class="hero__actions">
-        <a class="btn" href="#book">احجزي موعدك</a>
-        <a class="link" href="#services">شوفي الخدمات</a>
-      </div>
+    
+      </figure>
     </div>
   </section>
 
@@ -53,27 +71,27 @@
 
       <div class="switch" data-switch>
         <div class="seg" role="tablist" aria-label="نوع الخدمة">
-          <button type="button" role="tab" aria-selected="true" aria-controls="p-hair" id="t-hair">شعر</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="p-skin" id="t-skin" tabindex="-1">بشرة</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="p-nails" id="t-nails" tabindex="-1">أظافر</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="p-spa" id="t-spa" tabindex="-1">سبا</button>
+          <button type="button" role="tab" aria-selected="true" aria-controls="p-hair" id="t-hair"><svg class="ico" aria-hidden="true"><use href="#i-scissors"/></svg>شعر</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="p-skin" id="t-skin" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-drop"/></svg>بشرة</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="p-nails" id="t-nails" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-sparkles"/></svg>أظافر</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="p-spa" id="t-spa" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg>سبا</button>
         </div>
 
         <div class="menu" role="tabpanel" id="p-hair" aria-labelledby="t-hair">
           <article class="row">
             <h3>قص وتصفيف</h3>
             <p>قص بالمقص والسشوار على وشك.</p>
-            <a class="link row__action" href="#book" data-service="قص وتصفيف">احجزي</a>
+            <a class="link row__action" href="#book" data-service="قص وتصفيف">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="row">
             <h3>صبغة</h3>
             <p>لون كامل، ودرجة بتتظبط على لون بشرتك.</p>
-            <a class="link row__action" href="#book" data-service="صبغة">احجزي</a>
+            <a class="link row__action" href="#book" data-service="صبغة">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="row">
             <h3>بروتين وكيراتين</h3>
             <p>فرد وترطيب للشعر المتقصف.</p>
-            <a class="link row__action" href="#book" data-service="بروتين وكيراتين">احجزي</a>
+            <a class="link row__action" href="#book" data-service="بروتين وكيراتين">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
         </div>
 
@@ -81,17 +99,17 @@
           <article class="row">
             <h3>تنظيف بشرة</h3>
             <p>تنظيف عميق وتقشير، للبشرة الدهنية والجافة.</p>
-            <a class="link row__action" href="#book" data-service="تنظيف بشرة">احجزي</a>
+            <a class="link row__action" href="#book" data-service="تنظيف بشرة">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="row">
             <h3>فيشل</h3>
             <p>ماسك وترطيب قبل المناسبات.</p>
-            <a class="link row__action" href="#book" data-service="فيشل">احجزي</a>
+            <a class="link row__action" href="#book" data-service="فيشل">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="row">
             <h3>إزالة شعر</h3>
             <p>شمع دافئ للوجه والجسم.</p>
-            <a class="link row__action" href="#book" data-service="إزالة شعر">احجزي</a>
+            <a class="link row__action" href="#book" data-service="إزالة شعر">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
         </div>
 
@@ -99,17 +117,17 @@
           <article class="row">
             <h3>مانيكير</h3>
             <p>تشكيل وتلميع، وعناية بالجلد.</p>
-            <a class="link row__action" href="#book" data-service="مانيكير">احجزي</a>
+            <a class="link row__action" href="#book" data-service="مانيكير">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="row">
             <h3>باديكير</h3>
             <p>تنظيف وتقشير للقدمين.</p>
-            <a class="link row__action" href="#book" data-service="باديكير">احجزي</a>
+            <a class="link row__action" href="#book" data-service="باديكير">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="row">
             <h3>تركيب أظافر</h3>
             <p>جل بالطول والشكل اللي تختاريه.</p>
-            <a class="link row__action" href="#book" data-service="تركيب أظافر">احجزي</a>
+            <a class="link row__action" href="#book" data-service="تركيب أظافر">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
         </div>
 
@@ -117,17 +135,17 @@
           <article class="row">
             <h3>مساج</h3>
             <p>مساج للظهر والكتفين بزيوت دافئة.</p>
-            <a class="link row__action" href="#book" data-service="مساج">احجزي</a>
+            <a class="link row__action" href="#book" data-service="مساج">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="row">
             <h3>حمام مغربي</h3>
             <p>تقشير وترطيب للجسم كله.</p>
-            <a class="link row__action" href="#book" data-service="حمام مغربي">احجزي</a>
+            <a class="link row__action" href="#book" data-service="حمام مغربي">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="row">
             <h3>باقة استرخاء</h3>
             <p>حمام مغربي ومساج ورا بعض.</p>
-            <a class="link row__action" href="#book" data-service="باقة استرخاء">احجزي</a>
+            <a class="link row__action" href="#book" data-service="باقة استرخاء">احجزي<svg class="ico ico--dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
         </div>
       </div>
@@ -157,19 +175,19 @@
       </div>
       <dl class="facts">
         <div class="facts__cell">
-          <dt>العنوان</dt>
+          <dt><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>العنوان</dt>
           <dd>٤٤ شارع شبيب، الشيخ زايد، الإسماعيلية ٣</dd>
         </div>
         <div class="facts__cell">
-          <dt>المواعيد</dt>
+          <dt><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>المواعيد</dt>
           <dd><span class="fill" data-fill="hours">مواعيد الفتح</span></dd>
         </div>
         <div class="facts__cell">
-          <dt>التليفون</dt>
-          <dd><a class="link" href="tel:+201273030998">01273030998</a></dd>
+          <dt><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>التليفون</dt>
+          <dd><a class="link" href="tel:+201273030998"><bdi dir="ltr" class="num">01273030998</bdi></a></dd>
         </div>
         <div class="facts__cell">
-          <dt>على الخريطة</dt>
+          <dt><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg>على الخريطة</dt>
           <dd><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Mostafa+Bonjour+Beauty+Center&amp;query_place_id=ChIJs7Cy-f5b-BQR5B9j9RaKqD4" target="_blank" rel="noopener">افتحي على جوجل ماب</a></dd>
         </div>
       </dl>
@@ -184,7 +202,7 @@
       </div>
 
       <form class="card stock" id="booking" aria-labelledby="booking-title">
-        <p class="card__house" id="booking-title">Mostafa Bonjour</p>
+        <p class="card__house" id="booking-title" lang="en" dir="ltr">Mostafa Bonjour</p>
         <fieldset class="pick">
           <legend>الخدمة</legend>
           <div class="pick__chips">
@@ -211,8 +229,8 @@
 
         <p class="card__preview" id="preview" aria-live="polite">أهلاً، عايزة أحجز قص وتصفيف يوم السبت. ممكن أعرف المواعيد المتاحة؟</p>
 
-        <a class="btn btn--wide" id="wa" href="https://wa.me/201273030998?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener">ابعتي الحجز على واتساب</a>
-        <p class="card__note">أو كلمينا على <a class="link" href="tel:+201273030998">01273030998</a></p>
+        <a class="btn btn--wide" id="wa" href="https://wa.me/201273030998?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>ابعتي الحجز على واتساب</a>
+        <p class="card__note">أو كلمينا على <a class="link" href="tel:+201273030998"><bdi dir="ltr" class="num">01273030998</bdi></a></p>
       </form>
     </div>
   </section>
@@ -222,7 +240,7 @@
 <footer class="footer">
   <div class="container footer__inner">
     <p class="footer__mark">مصطفى بونجور</p>
-    <p class="footer__meta">٤٤ شارع شبيب، الشيخ زايد، الإسماعيلية ٣<br><a class="link" href="tel:+201273030998">01273030998</a><br>4.5 من 272 تقييم على جوجل</p>
+    <p class="footer__meta">٤٤ شارع شبيب، الشيخ زايد، الإسماعيلية ٣<br><a class="link" href="tel:+201273030998"><bdi dir="ltr" class="num">01273030998</bdi></a><br>4.5 من 272 تقييم على جوجل</p>
     <p class="footer__credits" data-credits>الصور من ويكيميديا كومنز: <a href="https://commons.wikimedia.org/wiki/File:Taking_rosemary_oil_from_a_bottle.jpg">formulatehealth</a> (CC BY 2.0)، <a href="https://commons.wikimedia.org/wiki/File:Rosa_canina_focus_stacked-20220522-RM-123334.jpg">Ermell</a> (CC BY-SA 4.0).</p>
   </div>
 </footer>
@@ -266,7 +284,8 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
   const sync = () => {
     const s = form.querySelector('input[name="service"]:checked').value;
     const d = form.querySelector('input[name="day"]:checked').value;
-    preview.textContent = 'أهلاً، عايزة أحجز ' + s + ' يوم ' + d + '. ممكن أعرف المواعيد المتاحة؟';
+    const msg = 'أهلاً، عايزة أحجز ' + s + ' يوم ' + d + '. ممكن أعرف المواعيد المتاحة؟';
+    if (preview.textContent !== msg) { preview.textContent = msg; preview.classList.remove('is-flash'); void preview.offsetWidth; preview.classList.add('is-flash'); }
     wa.href = build();
   };
   form.addEventListener('change', sync);
